@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-simple-pubmed"
+name = "iflow-mcp_mcp-simple-pubmed"
 version = "0.1.13"
 description = "An MCP server that provides access to PubMed articles through Entrez API."
 readme = "README.md"
